@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Погода</title>
+   <link rel="icon" type="image/png" sizes="256x256" href="погода.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Погода</h1>
+    <p class="subtitle">Узнай погоду в своём городе</p>
+
+    <div class="search">
+      <input id="city" type="text" placeholder="Введите город" value="Бишкек">
+      <button id="searchButton">Найти</button>
+    </div>
+
+    <div id="weather" class="weather">
+      <h2 id="cityName">Бишкек</h2>
+      <div id="icon" class="icon">☀️</div>
+      <p id="temperature" class="temperature">--°C</p>
+      <p id="description">Состояние погоды</p>
+
+      <div class="info">
+        <p>Ощущается: <b id="feels">--°C</b></p>
+        <p>Влажность: <b id="humidity">--%</b></p>
+        <p>Ветер: <b id="wind">-- км/ч</b></p>
+      </div>
+    </div>
+
+    <p id="message"></p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

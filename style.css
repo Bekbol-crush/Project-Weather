@@ -1,0 +1,102 @@
+body {
+  margin: 0;
+  padding: 20px;
+  background: #eaf4ff;
+  color: #24364b;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  max-width: 420px;
+  margin: 60px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 4px 15px #b8d4ee;
+}
+
+h1 {
+  margin-bottom: 5px;
+  color: #2674b8;
+}
+
+.subtitle {
+  margin-top: 0;
+  color: #71869a;
+}
+
+.search {
+  display: flex;
+  gap: 8px;
+  margin: 25px 0;
+}
+
+input {
+  width: 100%;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #cbddec;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #368bd0;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #236eae;
+}
+
+.weather {
+  padding: 20px;
+  background: #f1f8ff;
+  border-radius: 12px;
+}
+
+.weather h2 {
+  margin: 0;
+  color: #2674b8;
+}
+
+.icon {
+  margin-top: 10px;
+  font-size: 45px;
+}
+
+.temperature {
+  margin: 5px;
+  color: #2674b8;
+  font-size: 42px;
+  font-weight: bold;
+}
+
+.info {
+  margin-top: 20px;
+  padding-top: 10px;
+  border-top: 1px solid #d5e6f5;
+  text-align: left;
+}
+
+#message {
+  min-height: 18px;
+  color: #71869a;
+  font-size: 13px;
+}
+
+@media (max-width: 480px) {
+  .container {
+    margin: 20px auto;
+    padding: 18px;
+  }
+
+  .search {
+    flex-direction: column;
+  }
+}
